@@ -7,6 +7,8 @@ permalink: /03-manipulator-the-non-linear-scissor-arm/
 
 " Manipulator: The Non-Linear Scissor Arm"
 
+https://docs.google.com/document/d/1V8VT-OcVDvHTa6mvnsISzq1qokTLvjUaDxvpwGKJCdk/edit?usp=sharing
+
 Success! This achievement resolves the long-standing structural challenge—a puzzle that has persisted for more than one centuries—regarding the structural collapse of scissor arms during horizo[...]
 
 
