@@ -4,6 +4,8 @@ title: "The Aesthetic and Structural Innovation of Robotic Bodies"
 date: 2026-07-06
 ---
 
+https://docs.google.com/document/d/1d5GwW7J2rhdoXXttUciYW6JKlHqovtziG0nMsFusGZc/edit?usp=sharing
+
 The Aesthetic and Structural Innovation of Robotic Bodies 
 
 David Jian Tang, Smart Line Robotic Inc., Raleigh, NC27604, USA. 
