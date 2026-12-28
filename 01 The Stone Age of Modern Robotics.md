@@ -98,3 +98,5 @@ Final Question
 Are humanoid robots the inevitable future?
 Or are they simply another engineering assumption waiting to be overturned—just as heavier-than-air flight once was?
 The answer may determine the next century of robotics.
+
+https://docs.google.com/document/d/1nIUw4x2gp2B6n1GaWaE96psDuBah-4bLwDnQsvP6HO0/edit?usp=sharing
